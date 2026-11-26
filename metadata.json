@@ -1,0 +1,8 @@
+{
+  "name": "Canil S. Mallmann — Filhotes de Lulu",
+  "description": "Canil especializado na criação ética e seleção genética de Lulu da Pomerânia. Filhotes vacinados, vermifugados, com garantia de saúde e suporte veterinário.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
