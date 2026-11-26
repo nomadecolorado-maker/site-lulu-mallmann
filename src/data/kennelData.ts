@@ -192,7 +192,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     clientName: 'Mariana',
     dogName: 'Teddy',
     city: 'São Paulo/SP',
-    avatar: '/src/assets/images/br_cliente_mariana_teddy_1795626891720.jpg',
+    avatar: '/images/cliente-lulu-1.webp',
     quote: [
       'O Teddy chegou aqui em casa faz duas semanas e já tomou conta do sofá. Veio saudável, cheirosinho e sapeca kkk. Obrigada pelo carinho no atendimento do começo ao fim! 🐾',
     ],
@@ -202,7 +202,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     clientName: 'Rafael',
     dogName: 'Amora',
     city: 'Curitiba/PR',
-    avatar: '/src/assets/images/br_cliente_rafael_amora_1795626893270.jpg',
+    avatar: '/images/cliente-lulu-2.webp',
     quote: [
       'A Amora é uma bolinha de pelo que não desgruda da gente nem um minuto. Eu tinha receio de comprar de outro estado, mas deu tudo certinho na entrega. Apaixonado demais! ❤️',
     ],
@@ -212,7 +212,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     clientName: 'Camila & Lucas',
     dogName: 'Simba',
     city: 'Florianópolis/SC',
-    avatar: '/src/assets/images/br_cliente_camila_lucas_1795626895045.jpg',
+    avatar: '/images/cliente-lulu-3.webp',
     quote: [
       'Sempre sonhamos com um Lulu e o Simba é ainda mais lindo pessoalmente. Cheio de energia, esperto e já fez amizade com o prédio inteiro. Valeu cada segundo de espera! 😍',
     ],
@@ -222,7 +222,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     clientName: 'Fernanda',
     dogName: 'Theo e Lola',
     city: 'Porto Alegre/RS',
-    avatar: '/src/assets/images/br_cliente_fernanda_dupla_1795626895929.jpg',
+    avatar: '/images/cliente-lulu-4.webp',
     quote: [
       'Pegamos a Lola pra fazer companhia pro Theo. No começo ele ficou meio enciumado, mas hoje dormem até juntinhos. Dá gosto ver os dois correndo pela sala! 🥰',
     ],
@@ -232,7 +232,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     clientName: 'Gabriel & Ana',
     dogName: 'Paçoca',
     city: 'Belo Horizonte/MG',
-    avatar: '/src/assets/images/br_cliente_gabriel_ana_1795626897959.jpg',
+    avatar: '/images/cliente-lulu-5.webp',
     quote: [
       'O Paçoca virou o xodó da família. É super dócil e se adaptou muito rápido à nossa rotina. Tiraram todas as nossas dúvidas até depois que ele chegou. Recomendo de olhos fechados!',
     ],

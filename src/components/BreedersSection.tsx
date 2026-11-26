@@ -124,8 +124,7 @@ export function BreedersSection() {
             <br className="sm:hidden" /> e Mamães ❤️
           </h2>
           <p className="mt-3 text-base sm:text-[17px] text-[#635147] leading-relaxed">
-            Pais escolhidos priorizando saúde, temperamento e características da
-            raça.
+            Pais escolhidos priorizando temperamento e características da raça.
           </p>
         </div>
 
